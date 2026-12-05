@@ -1,0 +1,111 @@
+{
+  "execution_method": "All Python code cells executed in order in fresh namespaces; actual DataFrame displays and Matplotlib figures captured. No networked Jupyter kernel was available in the execution sandbox.",
+  "random_runs": [
+    {
+      "run": "original",
+      "test_size": 0.25,
+      "seed": 17,
+      "ROC_AUC": 0.5671787229164278,
+      "precision_top20": 0.06060606060606061,
+      "recall_top20": 0.30303030303030304,
+      "linear_rmse": [
+        57.450512537037895,
+        53.8962065881413
+      ],
+      "value_coverage": 0.34740471922720506
+    },
+    {
+      "run": "run_a",
+      "test_size": 0.2,
+      "seed": 17,
+      "ROC_AUC": 0.5176862507571169,
+      "precision_top20": 0.03787878787878788,
+      "recall_top20": 0.19230769230769232,
+      "linear_rmse": [
+        57.694255388997796,
+        57.062795517514104
+      ],
+      "value_coverage": 0.21094740950336618
+    },
+    {
+      "run": "run_b",
+      "test_size": 0.25,
+      "seed": 7,
+      "ROC_AUC": 0.5717069815430471,
+      "precision_top20": 0.05454545454545454,
+      "recall_top20": 0.2727272727272727,
+      "linear_rmse": [
+        67.86690161467651,
+        71.16865630138356
+      ],
+      "value_coverage": 0.33673088312403576
+    }
+  ],
+  "temporal": [
+    {
+      "index": "Temporal baseline",
+      "accuracy": 0.9474260679079957,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.5,
+      "average_precision": 0.05257393209200438
+    },
+    {
+      "index": "Temporal logistic (0.5 cutoff)",
+      "accuracy": 0.9474260679079957,
+      "precision": 0.0,
+      "recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.559356936416185,
+      "average_precision": 0.0609676012481096
+    },
+    {
+      "index": "Temporal logistic (top 20%)",
+      "accuracy": 0.7699890470974808,
+      "precision": 0.054945054945054944,
+      "recall": 0.20833333333333334,
+      "F1": 0.08695652173913043,
+      "ROC_AUC": 0.559356936416185,
+      "average_precision": 0.0609676012481096
+    }
+  ],
+  "temporal_split": [
+    {
+      "index": "Earlier completed campaigns: train",
+      "campaigns": 9,
+      "leads": 2391,
+      "donors": 82,
+      "conversion_rate": 0.034295273943956504
+    },
+    {
+      "index": "Last three campaigns: test",
+      "campaigns": 3,
+      "leads": 913,
+      "donors": 48,
+      "conversion_rate": 0.05257393209200438
+    }
+  ],
+  "checks": [
+    "exact contact capacity",
+    "disjoint random rows",
+    "outreach-only features",
+    "disjoint temporal campaigns",
+    "training completion precedes test outreach",
+    "Part 5 ranking compatibility",
+    "unseen category handled without refitting"
+  ],
+  "teammate_cells_preserved": true,
+  "remote_submission_status": {
+    "branch": "part4-logistic",
+    "pull_request": "https://github.com/huayubo-0701/mgs3101-group-project/pull/2",
+    "author": "Quanyin1211",
+    "review": "https://github.com/huayubo-0701/mgs3101-group-project/pull/1#pullrequestreview-6200048782",
+    "merged": false,
+    "commits": [
+      "https://github.com/huayubo-0701/mgs3101-group-project/commit/18622b842844f01e829ce4f8a567f39f5f56805e",
+      "https://github.com/huayubo-0701/mgs3101-group-project/commit/f23a09cd88e7f5c8911baeb64fdbff90ca4a4111",
+      "This coordination update; see PR #2 commit list"
+    ]
+  }
+}
